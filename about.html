@@ -30,6 +30,7 @@ text-shadow:0 1px 0 rgba(0,0,0,.25)}
 .panel{background:var(--panel);border:2px solid rgba(140,200,240,.75);border-radius:20px;padding:20px 20px 18px;margin-bottom:20px;
 box-shadow:0 0 0 1px rgba(4,26,51,.6),0 0 22px rgba(80,160,230,.35),inset 0 0 26px rgba(80,160,230,.12)}
 .panel h2{margin:0 0 8px;font-size:1.2rem;font-weight:800;display:flex;align-items:center;gap:10px}
+.panel h2{color:#5ff09a}.panel.o h2{color:#ffb938}.panel.p h2{color:#a98be0}.panel.b h2{color:#8cc8f0}
 .panel h2:before{content:'';flex:none;width:18px;height:16px;background:linear-gradient(#5ff09a,#0b8d45);
 clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .panel.o h2:before{background:linear-gradient(#ffb938,#c7770a)}.panel.p h2:before{background:linear-gradient(#a98be0,#7d4dc7)}.panel.b h2:before{background:linear-gradient(#8cc8f0,#4f9fd6)}
@@ -46,6 +47,11 @@ footer a{color:#bcd9ee;font-weight:600}
 a.button{display:inline-block;margin-top:10px;padding:12px 24px;border-radius:14px;color:#fff;text-decoration:none;font-weight:800;border:1.5px solid rgba(255,255,255,.55);background:linear-gradient(#27d36f,#0b8d45);box-shadow:0 4px 0 #06592b;text-shadow:0 1px 0 rgba(0,0,0,.25)}
 footer nav{justify-content:center;margin-bottom:12px}
 @media(max-width:480px){body{font-size:16px}.bar h1{font-size:1.25rem}nav{gap:7px}.pill{padding:7px 11px;font-size:.93rem}}
+.approw{display:flex;align-items:center;gap:16px;padding:12px 0;border-top:1.5px solid rgba(140,200,240,.4);color:#e8f3fb;text-decoration:none;font-weight:400}
+.approw:first-of-type{border-top:0}
+.approw img{flex:none;width:64px;height:64px;border-radius:15px;box-shadow:0 3px 0 rgba(0,0,0,.3)}
+.approw strong{font-size:1.08rem;font-weight:800;color:#ffd77a}
+.approw:hover strong{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -55,10 +61,11 @@ footer nav{justify-content:center;margin-bottom:12px}
 
 <div class="panel p"><h2>A career in quality</h2><p>I've spent 35 years in quality, Six Sigma, and Lean within automotive manufacturing, and one lesson keeps coming back: you can read a Cpk or an OEE figure without ever feeling what moves it. A chart can tell you a process is capable, but it rarely shows what a rushed pace, an uneven rhythm or one stoppage does to the numbers.</p></div>
 <div class="panel p"><h2>The gap</h2><p>These ideas are usually taught with formulas and tables. Working through them on paper explains the sums but not the feel, and it was never something you could pick up for a minute and come back to. I wanted people to play a short run and then see the same ideas in their own results.</p></div>
-<div class="panel p"><h2>Why Play Process Statistics</h2><p>So I built it, as a companion to <a href="https://greenwoodindustrialapps.github.io/Process-Capability/about.html">Process Capability Calculator App</a>, <a href="https://greenwoodindustrialapps.github.io/Scatter-Plot/about.html">Scatter Plot</a> and <a href="https://greenwoodindustrialapps.github.io/Rolled-Throughput-Yield/about.html">Rolled Throughput Yield</a>. A run is 30 cycles of tapping: hit the green part, avoid the red one, and keep a steady pace. Go too fast or too slow and your average drifts. Be uneven and your spread grows. Make a mistake and you get a bad part or a stop.</p><p>Your results then show your Cpk and OEE, a histogram and control chart of your own times, and a history of your runs. A coach question after each run asks you something about what just happened, and the Stat Guide explains the ideas in plain language.</p><p>Everything runs entirely on your own device. Nothing from your play ever leaves your phone.</p></div>
+<div class="panel p"><h2>Why Play Process Statistics</h2><p>So I built it, as a companion to my other apps, listed below. A run is 30 cycles of tapping: hit the green part, avoid the red one, and keep a steady pace. Go too fast or too slow and your average drifts. Be uneven and your spread grows. Make a mistake and you get a bad part or a stop.</p><p>Your results then show your Cpk and OEE, a histogram and control chart of your own times, and a history of your runs. A coach question after each run asks you something about what just happened, and the Stat Guide explains the ideas in plain language.</p><p>Everything runs entirely on your own device. Nothing from your play ever leaves your phone.</p></div>
+<div class="panel b"><h2>My other apps</h2><a class="approw" href="https://greenwoodindustrialapps.github.io/Process-Capability/about.html"><img src="img/app_capable.png" alt="" width="64" height="64"><span><strong>Process Capability Calculator</strong><br>Cp, Cpk, Pp and Ppk from your own data.</span></a><a class="approw" href="https://greenwoodindustrialapps.github.io/Scatter-Plot/about.html"><img src="img/app_scatter.png" alt="" width="64" height="64"><span><strong>Scatter Plot</strong><br>Correlation and regression for up to 4 columns of data.</span></a><a class="approw" href="https://greenwoodindustrialapps.github.io/Rolled-Throughput-Yield/about.html"><img src="img/app_rty.png" alt="" width="64" height="64"><span><strong>Rolled Throughput Yield RTY</strong><br>Rolled throughput yield and a Pareto of where your process loses it.</span></a></div>
 <div class="panel"><h2>Get in touch</h2><p>Questions, feedback, or just want to talk shop about process statistics and how to feel them? I'd like to hear from you.</p><a class="button" href="mailto:industrialapps@yahoo.com">Email Me</a></div>
 
-<footer>&copy; 2026 Play Process Statistics. All rights reserved. &middot; <a href="index.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="about.html">About</a></footer>
+<footer>&copy; 2026 Steven Greenwood. All rights reserved. &middot; <a href="index.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="about.html">About</a></footer>
 </div>
 </body>
 </html>
